@@ -43,7 +43,7 @@ Features of the proposed system
 - There is **no state** stored in addition to the S3 files and no state-management, such as a database. This architecture is fundamentally simple and **easy to understand and reason about**. It also leaves an auditable / debug-friendly trail of data.
 - Tasks are **heterogeneous** and can otherwise do almost anything. Data products are made by different people (researcher, data scientists, developers) with different skillsets in different teams. If the task can be packaged in a Docker image, the task can be run. This allows different people with different backgrounds to use whichever software environment is appropriate (Bash scripts, Python, R, Hadoop, etc.). In particular we can package existing custom processing tasks which would be unfeasible to rewrite. 
 - **Open source** with as little lock-in as possible.
-Cost-optimizable by potentially using Amazon spot instances. Thanks to idempotency, it doesn’t matter if tasks fail and have to be re-run.
+- **Cost-optimizable** by potentially using Amazon spot instances. Thanks to idempotency, it doesn’t matter if tasks fail and have to be re-run.
 - **High latency** (not time-sensitive). Fundamentally an offline, batch-processing system.
 
 
