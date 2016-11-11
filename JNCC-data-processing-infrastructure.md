@@ -33,7 +33,7 @@ Technologies to help us
 
 **Docker** (https://www.docker.com) is the world’s leading software containerization platform. Containers are a solution to the problem of how to get software to run reliably when moved from one computing environment to another.
 
-We propose to use Luigi, Amazon S3 storage and Docker to create a general-purpose offline task processing system. The tasks will be any kind of processing that can be packaged in a Docker container. The inputs and outputs to the tasks will be files on Amazon S3. Luigi will manage the dependencies between the tasks and input and outputs. This approach has been used in a number of big-data domains recently and should be feasible for us to implement. 
+We propose to use Luigi, Amazon S3 storage and Docker to create a general-purpose offline task processing system. The tasks will be any kind of processing that can be packaged in a Docker container. The inputs and outputs to the tasks will be files on Amazon S3. Luigi will manage the dependencies between the tasks and input and outputs. This approach has been used in a number of big-data domains recently and should be feasible for us to implement and support within JNCC. 
 
 Features of the proposed system
 -------------------------------
