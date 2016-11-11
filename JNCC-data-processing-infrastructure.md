@@ -22,7 +22,7 @@ Example 2. Creating wetness and vegetation indexes from Sentinel-2 satellite dat
 ---------------------------------------------------------------------------------
 An Earth Observation specialist within JNCC has created a novel way of generating valuable data products such as NDVI and NDWI (vegetation and wetness) indexes from Sentinel-2 data. This is a specialised, custom process, built on an individual workstation using a variety of software libraries and Python scripts. The process has been put together by a domain specialist who is not primarily a programmer. 
 
-Both examples (1) and (2) are kinds of processing **tasks** that need to run on each new piece of raw data. Moreover, the second example (the derived product), has a **dependency** on the first example (the raw product). This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel-2 data is acquired and (2) a particular derived product is created using it. The frequency and latency requirements for both kinds of processing are slow and long-form; in other words, these are offline batch jobs.
+Both examples (1) and (2) are kinds of processing **tasks** that need to run. Moreover, the second example (the derived product), has a **dependency** on the first example (the raw product). This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel-2 data is acquired and (2) a particular derived product is created using it. The frequency and latency requirements for both kinds of processing are slow and long-form; in other words, these are offline batch jobs.
 
 Technologies to help us
 -----------------------
