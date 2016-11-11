@@ -11,9 +11,9 @@ we need a **backend data processing infrastructure**.
 
 Acquiring and creating data products, in a way which is both automated and reliable, is a hard problem. We believe we can make a significant advance towards a solution to this problem within the EO proof of concept work by creating a simple system to underpin this processing.
 
-Example 1. Acquiring Sentinel-2 satellite data from European Space Agency web hub
+Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 ---------------------------------------------------------------------------------
-The ESA web hub makes Sentinel-2 data available for public download via HTTP. However, the service is unreliable and individual downloads of these relatively large data resources often fail. In practise, end users have found it necessary to repeatedly retry over the course of several days.
+The ESA web hub makes Sentinel data available for public download via HTTP. However, the service is unreliable and individual downloads of these relatively large data resources often fail. In practise, end users have found it necessary to repeatedly retry over the course of several days.
 
 
 A significant value-added service will be to make these raw Sentinel data products available in a reliable and complete collection. To achieve this we have built a downloader with failure and retry capabilities. 
@@ -22,7 +22,7 @@ Example 2. Creating wetness and vegetation indexes from Sentinel-2 satellite dat
 ---------------------------------------------------------------------------------
 An Earth Observation specialist within JNCC has created a novel way of generating valuable data products such as NDVI and NDWI (vegetation and wetness) indexes from Sentinel-2 data. This is a specialised, custom process, built on an individual workstation using a variety of software libraries and Python scripts. The process has been put together by a domain specialist who is not primarily a programmer. 
 
-Both examples (1) and (2) are kinds of processing **tasks** that need to run. Moreover, the second example (the derived product), has a **dependency** on the first example (the raw product). This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel-2 data is acquired and (2) a particular derived product is created using it. The frequency and latency requirements for both kinds of processing are slow and long-form; in other words, these are offline batch jobs.
+Both examples (1) and (2) are kinds of processing **tasks** that need to run. Moreover, the second example (the derived product), has a **dependency** on the first example (the raw product). This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired and (2) a particular derived product is created using it. The frequency and latency requirements for both kinds of processing are slow and long-form; in other words, these are offline batch jobs.
 
 Technologies to help us
 -----------------------
