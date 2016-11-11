@@ -13,16 +13,19 @@ Acquiring and creating data products, in a way which is both automated and relia
 
 Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 ---------------------------------------------------------------------------------
-The ESA web hub makes Sentinel data available for public download via HTTP. However, the service is unreliable and individual downloads of these relatively large data resources often fail. In practise, end users have found it necessary to repeatedly retry over the course of several days.
+The ESA web hub makes Sentinel data available for public download via HTTP. However, the service is unreliable and individual downloads of these relatively large data resources often fail. In practice, end users have found it necessary to repeatedly retry over the course of several days.
 
+We have built a downloader with failure and retry capabilities, to download Sentinel-2 data ready for processing.
 
-A significant value-added service will be to make these raw Sentinel data products available in a reliable and complete collection. To achieve this we have built a downloader with failure and retry capabilities. 
+Example 2. Creating Analysis Ready Data (ARD)
+---------------------------------------------
+JNCC's Earth Observation specialist has developed a novel processing chain to generate Analysis Ready Data from raw Sentinel-2 scenes, compensating in part for the short-comings of the ESA SNAP Toolbox for Sentinel-2 data.  This is a specialised, custom process, built on an individual workstation using a variety of software libraries and Python scripts. The process has been put together by a domain specialist who is not primarily a programmer. A current external contract will result in an updated library to improve cloud masking further which will be incorporated into the processing chain.  
 
-Example 2. Creating wetness and vegetation indexes from Sentinel-2 satellite data
----------------------------------------------------------------------------------
-An Earth Observation specialist within JNCC has created a novel way of generating valuable data products such as NDVI and NDWI (vegetation and wetness) indexes from Sentinel-2 data. This is a specialised, custom process, built on an individual workstation using a variety of software libraries and Python scripts. The process has been put together by a domain specialist who is not primarily a programmer. 
+Example 3. Creating wetness and vegetation indexes from Sentinel-2 satellite data (Intermediate Products)
+---------------------------------------------------------------------------------------------------------
+JNCC has created some example 'Intermediate Products' (Normalized Difference Vegetation Index (NDVI) and a specific Normalized Difference Wetness Index (NDWI)) based on the Sentinel-2 ARD and is refining the process further to produce products integrated over specific temporal ranges. 
 
-Both examples (1) and (2) are kinds of processing **tasks** that need to run. Moreover, the second example (the derived product), has a **dependency** on the first example (the raw product). This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired and (2) a particular derived product is created using it. The frequency and latency requirements for both kinds of processing are slow and long-form; in other words, these are offline batch jobs.
+All three examples are kinds of processing **tasks** that need to run. Moreover, the second and third examples (the ARD and derived products), are each **dependent** on the successful completion of the previous step. This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired, (2) the raw data is processed to ARD and (3) particular derived products are created using it. The frequency and latency requirements for all three kinds of processing are slow and long-form; in other words, these are offline batch jobs.
 
 Technologies to help us
 -----------------------
