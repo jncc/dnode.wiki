@@ -39,7 +39,7 @@ Features of the proposed system
 -------------------------------
 
 - File storage-based. Amazon S3 files are the only unit of abstraction. Tasks accept S3 files as **inputs** (dependencies) and create new S3 files as **outputs**. 
-- Tasks must be **idempotent** (repeatable without side-effects). It must not matter if a task fails and is run repeatedly. 
+- Tasks must be **idempotent** (repeatable without side-effects). It must not matter if a task fails midway through or is run repeatedly. 
 - There is **no state** stored in addition to the S3 files and no state-management, such as a database. This architecture is fundamentally simple and **easy to understand and reason about**. It also leaves an auditable / debug-friendly trail of data.
 - Tasks are **heterogeneous** and can otherwise do almost anything. Data products are made by different people (researcher, data scientists, developers) with different skillsets in different teams. If the task can be packaged in a Docker image, the task can be run. This allows different people with different backgrounds to use whichever software environment is appropriate (Bash scripts, Python, R, Hadoop, etc.). In particular we can package existing custom processing tasks which would be unfeasible to rewrite. 
 - **Open source** with as little lock-in as possible.
