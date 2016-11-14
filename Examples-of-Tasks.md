@@ -69,6 +69,10 @@ s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/downloadedProduc
 Example 2. Creating analysis-ready Sentinel data
 ------------------------------------------------
 
+![Workflow chart](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20ARD%20task.jpg)
+
+[Download chart (GraphML)](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20ARD%20task.graphml)
+
 S2ArdListTask
 On Success -->
 S2ArdCreateTask
