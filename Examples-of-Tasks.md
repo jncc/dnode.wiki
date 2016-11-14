@@ -15,7 +15,7 @@ EsaDownloadTask
 On success -->
 EsaCatalogueTask
 
-### EsaDownloadListTask
+### SentinelListTask
 Composes a json list of new products that should be downloaded by collecting data on newly available products and evaluation which previously identified products haven't already been downloaded.
 
 Depends on 2 files
@@ -36,7 +36,7 @@ Outputs
 
 s3://our-sentinel2-bucket/esa-download-workflow/[current date]/avaialabelProducts.json - List of available products from last run
 
-### EsaDownloadTask
+### SentinelDownloadTask
 Downloads each available product to the s3 sentinel product bucket.
 
 Depeds on EsaDownloadListTask
@@ -56,7 +56,7 @@ s3://our-sentinel2-bucket/esa-download-workflow/[current date]/downloadedProduct
 
 May need to accomodate partially downloaded files between runs
  
-### EsaCatalogueTask
+### SentinelCatalogueTask
 
 Depends on EsaDownloadTask
 
