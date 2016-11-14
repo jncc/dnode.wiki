@@ -19,8 +19,10 @@ EsaCatalogueTask
 Composes a json list of new products that should be downloaded by collecting data on newly available products and evaluation which previously identified products haven't already been downloaded.
 
 Depends on 2 files
-s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/availabelProducts.json - List of available products from last run
-s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/downloadedProducts.json - List of downloaded products
+
+s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/availabelProducts.json - List of available products from last run
+
+s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/downloadedProducts.json - List of downloaded products
 
  - Reads in list of Products from prevoius run from s3 folder - availableProductsList
  - Takes latest ESA ingestion date from previous run - lastIngestionDate
@@ -31,7 +33,8 @@ s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/downloadedProduc
  - Writes availableProductList to json file on s3
  
 Outputs 
-s3://our-sentinel2-bucket/esa-download-workflow/<current date>/avaialabelProducts.json - List of available products from last run
+
+s3://our-sentinel2-bucket/esa-download-workflow/[current date]/avaialabelProducts.json - List of available products from last run
 
 ### EsaDownloadTask
 Downloads each available product to the s3 sentinel product bucket.
@@ -39,7 +42,8 @@ Downloads each available product to the s3 sentinel product bucket.
 Depeds on EsaDownloadListTask
 
 Depends on 1 file
-s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/avaialabelProducts.json - List of available products from last run
+
+s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/avaialabelProducts.json - List of available products from last run
 
  - Reads in avaialable products file
  - Attempts to download each available product from the ESA hub or determine if it is available in other repositories
@@ -47,7 +51,8 @@ s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/avaialabelProduc
  - Writes the metadata and location for each successfully downloaded product to downloadedProducts.json
 
 Outputs
-s3://our-sentinel2-bucket/esa-download-workflow/<current date>/downloadedProducts.json - List of downloaded products
+
+s3://our-sentinel2-bucket/esa-download-workflow/[current date]/downloadedProducts.json - List of downloaded products
 
 May need to accomodate partially downloaded files between runs
  
@@ -59,7 +64,8 @@ Writes the properties and other metadata to the catalogue (generates new catalog
 Calls the catalogue API with the relevant info. 
 
 Depends on 1 file
-s3://our-sentinel2-bucket/esa-download-workflow/<last run date>/downloadedProducts.json - List of downloaded products
+
+s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/downloadedProducts.json - List of downloaded products
 
 - Reads in downloadedProducts
 - Calls the catalogue service api generating a new record from the json data in downloaded products.
@@ -86,12 +92,15 @@ Generates ARD source list of s2 raw products from catalogue
 
 The logic of this process is yet to be defined 
 
-Outputs - s3://our-sentinel2-bucket/s2-ard-workflow/<current date>/ardSources.json - List of s2 raw products for processing into ard products
+Outputs
+
+s3://our-sentinel2-bucket/s2-ard-workflow/[current date]/ardSources.json - List of s2 raw products for processing into ard products
 
 ### S2ArdCreateTask 
 
 Depends on 1 file
-s3://our-sentinel2-bucket/s2-ard-workflow/<current date>/ardSources.json - List of s2 raw products for processing into ard products
+
+s3://our-sentinel2-bucket/s2-ard-workflow/[current date]/ardSources.json - List of s2 raw products for processing into ard products
 
 - Read in Ard Sorce List
 - Download each s2 product in the list from the s2 repository to the local workspace
@@ -102,12 +111,14 @@ s3://our-sentinel2-bucket/s2-ard-workflow/<current date>/ardSources.json - List 
 - Write metadata (including lineage) to generatedProducts.json
 
 Outputs
-s3://our-sentinel2-bucket/s2-ard-workflow/<current date>/generatedProducts.json
+
+s3://our-sentinel2-bucket/s2-ard-workflow/[current date]/generatedProducts.json
 
 ### S2ArdCatalogTask
 
 Depends on 1 file
-s3://our-sentinel2-bucket/s2-ard-workflow/<current date>/generatedProducts.json
+
+s3://our-sentinel2-bucket/s2-ard-workflow/[current date]/generatedProducts.json
 
 - Read in generated products
 - Calls the catalogue service api generating a new record from the json data in generatedProducts.
