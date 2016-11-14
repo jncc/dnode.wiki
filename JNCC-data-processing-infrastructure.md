@@ -17,13 +17,13 @@ The ESA web hub makes Sentinel data available for public download via HTTP. Howe
 
 We have built a downloader with failure and retry capabilities, to download Sentinel-2 data ready for processing.
 
-Example 2. Creating "analysis-ready" Sentinel data
---------------------------------------------------
+Example 2. Creating "analysis-ready" Sentinel-2 data
+----------------------------------------------------
 JNCC's Earth Observation specialist has developed a novel processing chain to generate Analysis Ready Data (ARD) from raw Sentinel-2 scenes, compensating in part for the short-comings of the ESA SNAP Toolbox for Sentinel-2 data.  This is a specialised, custom process, built on an individual workstation using a variety of software libraries and Python scripts. The process has been put together by a domain specialist who is not primarily a programmer. A current external contract will result in an updated library to improve cloud masking further which will be incorporated into the processing chain.  
 
-Example 3. Creating wetness and vegetation indexes from Sentinel-2 satellite data (Intermediate Products)
----------------------------------------------------------------------------------------------------------
-JNCC has created some example "intermediate products" (Normalized Difference Vegetation Index (NDVI) and a specific Normalized Difference Wetness Index (NDWI)) based on the Sentinel-2 ARD and is refining the process further to produce products integrated over specific temporal ranges. 
+Example 3. Creating wetness and vegetation indexes from Sentinel-2 satellite data
+---------------------------------------------------------------------------------
+JNCC has created some example "intermediate products" - Normalized Difference Vegetation Index (NDVI) and a specific Normalized Difference Wetness Index (NDWI) - based on Sentinel-2 ARD, and is refining the process further to produce products integrated over specific temporal ranges. 
 
 All three examples are kinds of processing **tasks** that need to run. Moreover, the second and third examples (the ARD and derived products), are each **dependent** on the successful completion of the previous step. This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired, (2) the raw data is processed to ARD and (3) particular derived products are created using it. The frequency and latency requirements for all three kinds of processing are slow and long-form; in other words, these are offline batch jobs.
 
