@@ -5,6 +5,8 @@ Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 
 ![Work flow chart](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task.jpg)
 
+[https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task.graphml](Download graph in graphml format)
+
 ### Workflow
 
 EsaDownloadListTask
