@@ -9,11 +9,11 @@ Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 
 ### Workflow
 
-EsaDownloadListTask
+SentinelListTask
 On success -->
-EsaDownloadTask
+SentinelDownloadTask
 On success -->
-EsaCatalogueTask
+SentinelCatalogueTask
 
 ### SentinelListTask
 Composes a json list of new products that should be downloaded by collecting data on newly available products and evaluation which previously identified products haven't already been downloaded.
