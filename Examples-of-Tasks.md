@@ -3,6 +3,8 @@ Each task is configured and instantiated in a docker container. Inputs and outpu
 Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 -------------------------------------------------------------------------------
 
+![Work flow chart](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task.jpg)
+
 ### Workflow
 
 EsaDownloadListTask
