@@ -1,1 +1,1 @@
-Welcome to the dnode wiki!
+Welcome to the D-Node wiki.
