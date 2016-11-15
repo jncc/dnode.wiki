@@ -5,6 +5,7 @@ JNCC data-processing infrastructure
 In order to (1) automatically and (2) reliably
  
 - acquire raw data products
+- create standard analysis ready products
 - create derived data products
 
 we need a **backend data processing infrastructure**.
