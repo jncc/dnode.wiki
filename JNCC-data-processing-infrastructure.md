@@ -36,7 +36,7 @@ The work required here is to produce an integrated product across a time period 
 
 Tasks and pipelines
 -------------------
-All three examples are kinds of processing **tasks** that need to run. Moreover, the second and third examples are each **dependent** on the successful completion of the previous step. This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired, (2) the raw data is processed to ARD and (3) particular derived products are created using the ARD. The frequency and latency requirements for all three kinds of processing are slow and long-form; in other words, these are offline batch jobs (this is background processing).
+All three examples are kinds of processing **tasks** that need to run. Moreover, the second and third examples are each **dependent** on the successful completion of the previous step. This structure can also be conceived as a **pipeline** in which (1) the raw Sentinel data is acquired, (2) the raw data is processed to ARD and (3) particular derived products are created using the ARD. The frequency and latency requirements for all three kinds of processing are low, slow and long-form; in other words, these are offline batch jobs.
 
 Technologies to help us
 -----------------------
