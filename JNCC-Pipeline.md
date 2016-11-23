@@ -1,6 +1,6 @@
-JNCC data-processing infrastructure
-===================================
-**A managed pipeline of data-processing tasks**
+D-Node Pipeline
+===============
+**A managed infrastructure for data-processing tasks**
 
 In order to (1) automatically and (2) reliably
  
