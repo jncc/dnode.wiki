@@ -10,7 +10,7 @@ Our goals are
 - how to ensure the server remains responsive when an individual user places it under heavy load 
 
 
-For example, it might involve
+Specific tasks might involve:
 
 - examining the geospatial data we are serving
 - looking at our AWS setup
