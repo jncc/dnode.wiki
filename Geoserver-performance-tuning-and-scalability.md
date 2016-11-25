@@ -1,4 +1,4 @@
-Within JNCC we have basic knowledge of Geoserver and have created instances hosting WMS services in our AWS cloud. 
+Within JNCC we have basic knowledge of Geoserver and have created instances hosting WMS services in our cloud environment.
 
 We now need some additional expertise and support to take our understanding and practice to a more advanced level. 
 
@@ -6,8 +6,12 @@ This would be, initially, three one hour sessions over a screenshare with our th
 
 Our goals are
 - to understand practical best practices for hosting Geoserver instances
-- how to maintain reasonable performance in the face of spikes in demand
-- how to ensure the server remains responsive when an individual user places it under heavy load 
+- how to scale for a given number of potential users, what the practical limits are for serving user requests on hardware
+- how to practically scale out geoserver instances, we have some limited experience creating multi geoserver clusters, but need some help to understand the practicalities of managing these clusters and best practices when scaling
+ - how to maintain reasonable performance in the face of spikes in demand (potentially scaling out as above or by improving our data to increase performance)
+ - what the practical limits are with data of varying complexity, before measures have to be taken to mitigate them
+ - use of geowebcache in a potential cluster
+- how to ensure the server(s) remain(s) responsive when an individual user places it under heavy load 
 
 
 Specific tasks might involve:
