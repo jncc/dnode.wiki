@@ -4,8 +4,16 @@ We now need some additional expertise and support to take our understanding and 
 
 This would be, initially, three one hour sessions over a screenshare with our three in-house developers.
 
-In particular, our goals are
+Our goals are
 - to understand practical best practices for hosting Geoserver instances
 - how to maintain reasonable performance in the face of spikes in demand
 - how to ensure the server remains responsive when an individual user places it under heavy load 
-http://docs.geoserver.org/stable/en/user/extensions/controlflow/
+
+
+For example, it might involve
+
+- examining the geospatial data we are serving
+- looking at our AWS setup
+- understanding the service we want to provide
+- setting up this module http://docs.geoserver.org/stable/en/user/extensions/controlflow/ if other appropriate steps
+
