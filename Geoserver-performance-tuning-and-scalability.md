@@ -8,11 +8,9 @@ Our goals are
 - to understand practical best practices for hosting Geoserver instances
 - how to scale for a given number of potential users
 - how to scale out geoserver instances (for example, we have some limited experience creating multi geoserver clusters, but need some help to understand the practicalities of managing these clusters and best practices when scaling)
- - how to maintain reasonable performance in the face of spikes in demand (potentially scaling out as above or by improving our data to increase performance)
- - what the practical limits are with data of varying complexity, before measures have to be taken to mitigate them
+- how to maintain reasonable performance in the face of spikes in demand (potentially scaling out as above or by improving our data to increase performance)
 - use of geowebcache in a potential cluster
 - how to ensure the server(s) remain(s) responsive when an individual user places it under heavy load 
-
 
 Specific tasks might involve:
 
