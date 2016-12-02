@@ -6,7 +6,9 @@
 This web application is a "deli counter" for generalist GIS users, allowing them to consume Sentinal-2 data as standard GIS data. The app give you a practical way to work with a *usable subset* of data layers, accessed via WMS, obviating the need for a GIS client plugin.  By filtering on bounding box, date, cloud cover and dataset the user is given a custom URL which can be easily pasted into their GIS client tool of choice. We explicitly support Arc and QGIS desktop clients, and the service will be based on open OGC standards. 
 
 ### Schedule
-- End of December - a work-in-progress live app with a map accessing test data
+- Mid December - custom GetCapabilities working as planned
+- End of December - a work-in-progress publicly-viewable app with a map accessing static test data
+- Mid Jan - Map working interactively
 - End of January - a working alpha, using the real data from the node
 
 ## D-Node Pipeline
