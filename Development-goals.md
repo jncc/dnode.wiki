@@ -3,7 +3,7 @@
 
 *A web app for GIS users to visualise, select and consume a "custom set" of Sentinel-2 analysis-ready data.*
 
-This web application is a "deli counter" for generalist GIS users, allowing them to consume Sentinal-2 data as standard GIS data. The app give you a practical way to work with a *usable subset* of data layers, accessed via WMS, obviating the need for a GIS client plugin.  By filtering on bounding box, date, cloud cover and dataset the user is given a custom URL which can be easily pasted into their GIS client tool of choice. We explicitly support Arc and QGIS desktop clients, and the service will be based on open OGC standards. 
+This web application is a "deli counter" for generalist GIS users, allowing them to consume Sentinal-2 data as standard GIS data. The app provides a practical way to work with a *usable subset* of data layers, accessed via WMS, obviating the need for a GIS client plugin.  By filtering on bounding box, date, cloud cover and dataset the user is given a custom URL which can be easily pasted into their GIS client tool of choice. We explicitly support Arc and QGIS desktop clients, and the service will be based on open OGC standards. 
 
 ### Schedule
 - 16 December - custom GetCapabilities working as planned
