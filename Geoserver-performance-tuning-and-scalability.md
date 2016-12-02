@@ -2,7 +2,7 @@ Within JNCC we have basic to intermediate knowledge of Geoserver and have create
 
 We now need some additional expertise and support to take our understanding and practice to a more advanced level. 
 
-This would be, initially, three one hour sessions over a screenshare with our three in-house developers. There is potential for more significant work helping us to build and deploy a production facility.
+This would be, initially, three one hour sessions over a screenshare with our three in-house developers. There is potential for further sustained work helping us to build and deploy a production facility.
 
 Our goals are
 - to understand practical best practices for hosting Geoserver instances
