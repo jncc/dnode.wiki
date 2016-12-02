@@ -7,7 +7,10 @@ This web application is a "deli counter" for generalist GIS users, allowing them
 
 ### Schedule
 - Mid December - custom GetCapabilities working as planned
-- End of December - a work-in-progress publicly-viewable app with a map accessing static test data
+  - with demo (fake) data, working in QGIS and Arc GIS
+- End of December - a work-in-progress publicly-viewable app with a map
+  - automated deployment and AWS production environment
+  - accessing static test data
 - Mid Jan - Map working interactively
 - End of January - a working alpha, using the real data from the node
 
