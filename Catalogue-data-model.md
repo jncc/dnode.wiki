@@ -1,4 +1,4 @@
-The catalogue describes data **products** and **collections** of products.
+The catalogue describes data **products** and **collections** of data products.
 
 ## product
 - `id` (UUID)
