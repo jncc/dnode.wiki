@@ -1,20 +1,18 @@
-The catalogue stores records which describe **products** and **collections** of products (...is this right?)...
-
-## collection
-- `id` UUID
-- `name` - String The name of the collection - ie sentinel 2 raw or GB National Forest Inventory
-- `footprint` Geometry The area covered by the collection. For example, for some collections it may be appropriate to specify a UK bounding box. This doesn't imply that there is necessarily data for the entire UK.
-- metadata - JSONB - Topcat compatible metadata document for the collection https://github.com/jncc/topcat/blob/master/Catalogue.Gemini/Model/Metadata.cs
+The catalogue describes data **products** and **collections** of products.
 
 ## product
-- `id` UUID
-- 'collection_id' - uuid - The id of the products associated collection. 
-- metadata - JSONB - Topcat compatible metadata document for the product
-- properties - JSONB - The product specific properties. For a sentinel product, for example, the properties would be the data returned by the ESA portal at the time the product is downloaded.
-- type(?) - Indicator of the type of data file, wms, 
-- representations - JSONB - Collection of locations for different representations of the data ie file paths, wms url's etc
-- `footprint` Geometry The most detailed geometry available that is covered by the product for searching#
+- `id` (UUID)
+- `collection_id` (UUID) The id of the product's associated collection. 
+- `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the product.
+- `properties` (JSONB) The product-specific properties. For example, for a Sentinel-2 product the properties would be the data returned by the ESA portal at the time the product is downloaded.
+- `representations` (JSONB) The collection of locations of different representations of the data, e.g. S3 path, WMS url.
+- `footprint` (Geometry) The most detailed geometry available that is covered by the product, for searching.
 
+## collection
+- `id` (UUID)
+- `name` (String) The name of the collection. For example, 'Sentinel-2 Raw', 'GB National Forest Inventory'
+- `footprint` (Geometry) The area covered by the collection. For example, for some collections it may be appropriate to specify a UK bounding box. This doesn't imply that there is necessarily data for the entire UK.
+- `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the collection.
 
 ## product_lineage
 
