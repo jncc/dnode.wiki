@@ -28,5 +28,6 @@ chmod +x Miniconda3-latest-Linux-x86_64.sh
 
 Put scripts into same folder as data
 
-   export CPL_ZIP_ENCODING=UTF-8
-   sh Pre_Processing.sh
+export CPL_ZIP_ENCODING=UTF-8
+
+sh Pre_Processing.sh
