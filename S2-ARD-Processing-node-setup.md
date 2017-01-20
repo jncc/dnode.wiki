@@ -1,25 +1,29 @@
+Upload scripts from Z:\Prog101-EOMonitoringApplications\PreProcessing_Workflow\Pre_ProcessingS2_V3
+
+Upload data S2A_OPER_PRD_MSIL1 etc
+
 Download miniconda
 http://conda.pydata.org/miniconda.html
 -64bit python 3.5 version
 Download miniconda3-latest-linux-x86_64.sh
  chmod +x Miniconda3-latest-Linux-x86_64.sh
  ./Miniconda3-latest-Linux-x86_64.sh
-	-enter 
-	-yes
-	-enter - default location
+	-yes to licesnse
+	-yes to default location
 	-yes - add to PATH
-
- conda install anaconda-client
- 	-proceed y
- conda install proj4
- 	-proceed y
- conda install -c conda-forge rios=1.4.3
- 	-proceed y
- conda env create au-eoed/au-osgeo-lnx
- 
+    conda install anaconda-client
+    conda create --name osgeoenv python=3.5 
+    source activate osgeoenv 
 	
- 
+    conda install -c conda-forge gdal 
+    conda install -c conda-forge tuiview 
+    conda install -c conda-forge -c rios rsgislib 
+    conda install -c conda-forge -c rios rios 
+    conda install -c conda-forge -c rios arcsi 
+    conda install -c conda-forge scikit-learn
+	
 
-Upload scripts from Z:\Prog101-EOMonitoringApplications\PreProcessing_Workflow\Pre_ProcessingS2_V3
+Put scripts into same folder as data
 
-Upload data S2A_OPER_PRD_MSIL1 etc
+export CPL_ZIP_ENCODING=UTF-8
+sh Pre_Processing.sh
