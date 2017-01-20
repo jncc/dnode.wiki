@@ -5,9 +5,12 @@ Upload data S2A_OPER_PRD_MSIL1 etc
 Download miniconda
 http://conda.pydata.org/miniconda.html
 -64bit python 3.5 version
+
 Download miniconda3-latest-linux-x86_64.sh
- chmod +x Miniconda3-latest-Linux-x86_64.sh
- ./Miniconda3-latest-Linux-x86_64.sh
+
+chmod +x Miniconda3-latest-Linux-x86_64.sh
+
+./Miniconda3-latest-Linux-x86_64.sh
 	-yes to licesnse
 	-yes to default location
 	-yes - add to PATH
