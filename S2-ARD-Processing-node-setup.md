@@ -14,8 +14,11 @@ chmod +x Miniconda3-latest-Linux-x86_64.sh
 	-yes to licesnse
 	-yes to default location
 	-yes - add to PATH
+
     conda install anaconda-client
+
     conda create --name osgeoenv python=3.5 
+
     source activate osgeoenv 
 	
     conda install -c conda-forge gdal 
