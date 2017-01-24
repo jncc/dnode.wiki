@@ -34,3 +34,11 @@ Put scripts into same folder as data
 export CPL_ZIP_ENCODING=UTF-8
 
 sh Pre_Processing.sh
+
+#To execute
+
+source activate osgeoenv 
+
+export CPL_ZIP_ENCODING=UTF-8
+
+sh Pre_Processing.sh
