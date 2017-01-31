@@ -1,5 +1,5 @@
 ## Workflow 
-The workflow can be separated into two parts in this case, a product list manager (check remote api for available products and remove products that we have already downloaded i.e. stored in the database catalog) and a product downloader (takes the output of the product list manager and iterates over the provided list)
+The workflow can be separated into two parts in this case, a [product list manager](#product-list-manager) (check remote api for available products and remove products that we have already downloaded i.e. stored in the database catalog) and a [product downloader](#product-downloader) (takes the output of the product list manager and iterates over the provided list)
 
 This relationship is loosely described in the diagrams below;
 
