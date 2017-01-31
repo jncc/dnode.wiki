@@ -52,13 +52,13 @@ The dowloader can be broken down into several smaller steps, the first of which 
   }
   ```
  7.  Push extracted data up to S3 bucket
- 8.  Create entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
+ 8.  Create entry in database catalog with this extracted information as shown in [schema](#database-schema)
  9.  Check for the existence of any OSNI formatted data (i.e. look for OSNI1952 folder)
   - IF folder exists continue to step 10
   - If folder does not exist continue to step 1
  10.  Extract OSNI footprint as per step 5
  11.  Extract OSNI metadata as per step 6
- 12.  Create OSNI entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
+ 12.  Create OSNI entry in database catalog with this extracted information as shown in [schema](#database-schema)
  13.  Loop back to step 1
  14.  Write out the successfully downloaded product ids into the _success.json and finish
 
