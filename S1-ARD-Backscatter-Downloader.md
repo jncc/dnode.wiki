@@ -38,7 +38,7 @@ The dowloader can be broken down into several smaller steps, the first of which 
     "ResourceLocator": "URL to the data on S3",
     "AdditionalInformationSource": "URL to any additional metadata for this product",
     "DataFormat": "GeoTIFF",
-    "ResponsibleOrganisation": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+    "ResponsibleOrganisation": {"Name":"...", "Role":"...", "Email":"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
     "LimitationsOnPublicAccess": "Any limitations of public access or use",
     "UseConstraints": "Any constraints on the use of this data",
     "Copyright": "Copyright information",
@@ -46,7 +46,7 @@ The dowloader can be broken down into several smaller steps, the first of which 
     "Extent": {"Value": "urn:ogc:def:crs:EPSG::4326", "Vocab": "http://www.epsg-registry.org/"}, //Info about the spatial ref of the bounding box
     "BoundingBox": {"North":"...", "South":"...", "East":"...", "West":"..."}, //Lat/Long bounds of the data
     "MetadataDate": "20170131T101523", // Creation Timestamp for this metadata entry
-    "MetadataPointOfContact": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+    "MetadataPointOfContact": {"Name":"...", "Role":"...", "Email":"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
     "ResourceType": "dataset",
     "RawMetadata": "Raw Metadata XML dump"
   }
@@ -61,3 +61,16 @@ The dowloader can be broken down into several smaller steps, the first of which 
  12.  Create OSNI entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
  13.  Loop back to step 1
  14.  Write out the successfully downloaded product ids into the _success.json and finish
+
+### Database Schema
+The schema of a record in our catalog is as follows;
+
+```
+id uuid \\ ID of this product
+collection_id uuid \\ The collection ID of the collection that this product is part of
+metadata jsonb \\ The metadata for this product as a TopCat record representation
+product jsonb \\ Product specific metadata for this item i.e. {'product_id': 'remote product id', ...}
+representations jsonb \\ Representations of this product and where they are i.e. {"s3": [{"url":"...", "type":"data"}, ...], "wms": {"url":"...", "layername":"..."}}
+footprint geometry(wgs84) \\ WGS84 Footprint of this product
+```
+
