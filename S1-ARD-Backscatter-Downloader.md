@@ -12,3 +12,51 @@ This wanted products lists can then be picked up by the Product Downloader at an
 
 ### Product Downloader
 The Product Downloader takes the most recently created folder containing a (list.json) and no success file (_success.json) [Should probably have a catch to prevent us from downloading a very out of date information] from the Product List Manager step, it will then iterate over the list and download the files from a remote S3 bucket in this case but could easily also  substitute this for a download URL anywhere else.
+
+The dowloader can be broken down into several smaller steps, the first of which is a simple iterative loop over each of the products in the input list;
+ 1.  Get next product in wanted list;
+   - IF there are no more products go to step 14 ELSE continue to step 2
+ 2.  Attempt to download the product
+ 3.  Check the remote api checksum against a checksum calculated from the downloaded file
+   - IF the checksum does not match, record this product into a _failure.json file and goto step 1
+   - IF the checksum matches continue to step 4
+ 4.  Extract files from the downloaded package
+ 5.  Extract footprint for data from the first /Footprint folder (create a WGS84 footprint file for entry into the database catalog)
+ 6.  Extract the metadata from the first level XML metadata file, creating a TopCat standard metadata entry for use in the database catalog i.e. 
+```javascript
+{
+  "ID": "bc24a058-3488-4929-b81a-517ab41bf529", // UUID should match the database ID given to the product,
+  "Title": "S1A_IW_GRDH_1SSV_20160817T105358_20160817T105423_012639_013D5D_68E8.SAFE", // Should match the folder in S3
+  "Abstract": "Simple Abstract, should be mostly generic across these products",
+  "TopicCategory": "A UK Gemini Topic Category"
+  "Keywords": [{"Value":"", "Vocab":""}, ...], // A list of keywords with an associated Vocabularly
+  "TemporalExtent": {"Begin": "20160817T105358", "End": "20160817T105423"}, // Timestamps for beginning and end of capture
+  "DatasetReferenceDate": "20170131T101523", // Timestamp for when this product was created
+  "Lineage": "Lineage Description, should be mostly generic across these products",
+  "SpatialResoultion": "10", // The spatial resolution of the data, should be the same across these products barring a new process
+  "ResourceLocator": "URL to the data on S3",
+  "AdditionalInformationSource": "URL to any additional metadata for this product",
+  "DataFormat": "GeoTIFF",
+  "ResponsibleOrganisation": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+  "LimitationsOnPublicAccess": "Any limitations of public access or use",
+  "UseConstraints": "Any constraints on the use of this data",
+  "Copyright": "Copyright information",
+  "SpatialReferenceSystem": "The spatial reference system of this data as a OGC urn identifier",
+  "Extent": {"Value": "urn:ogc:def:crs:EPSG::4326", "Vocab": "http://www.epsg-registry.org/"}, //Info about the spatial ref of the bounding box
+  "BoundingBox": {"North":"...", "South":"...", "East":"...", "West":"..."}, //Lat/Long bounds of the data
+  "MetadataDate": "20170131T101523", // Creation Timestamp for this metadata entry
+  "MetadataPointOfContact": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+  "ResourceType": "dataset",
+  "RawMetadata": "Raw Metadata XML dump"
+}
+```
+ 7.  Push extracted data up to S3 bucket
+ 8.  Create entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
+ 9.  Check for the existence of any OSNI formatted data (i.e. look for OSNI1952 folder)
+  - IF folder exists continue to step 10
+  - If folder does not exist continue to step 1
+ 10.  Extract OSNI footprint as per step 5
+ 11.  Extract OSNI metadata as per step 6
+ 12.  Create OSNI entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
+ 13.  Loop back to step 1
+ 14.  Write out the successfully downloaded product ids into the _success.json and finish
