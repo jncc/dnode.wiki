@@ -23,33 +23,34 @@ The dowloader can be broken down into several smaller steps, the first of which 
  4.  Extract files from the downloaded package
  5.  Extract footprint for data from the first /Footprint folder (create a WGS84 footprint file for entry into the database catalog)
  6.  Extract the metadata from the first level XML metadata file, creating a TopCat standard metadata entry for use in the database catalog i.e. 
-```javascript
-{
-  "ID": "bc24a058-3488-4929-b81a-517ab41bf529", // UUID should match the database ID given to the product,
-  "Title": "S1A_IW_GRDH_1SSV_20160817T105358_20160817T105423_012639_013D5D_68E8.SAFE", // Should match the folder in S3
-  "Abstract": "Simple Abstract, should be mostly generic across these products",
-  "TopicCategory": "A UK Gemini Topic Category"
-  "Keywords": [{"Value":"", "Vocab":""}, ...], // A list of keywords with an associated Vocabularly
-  "TemporalExtent": {"Begin": "20160817T105358", "End": "20160817T105423"}, // Timestamps for beginning and end of capture
-  "DatasetReferenceDate": "20170131T101523", // Timestamp for when this product was created
-  "Lineage": "Lineage Description, should be mostly generic across these products",
-  "SpatialResoultion": "10", // The spatial resolution of the data, should be the same across these products barring a new process
-  "ResourceLocator": "URL to the data on S3",
-  "AdditionalInformationSource": "URL to any additional metadata for this product",
-  "DataFormat": "GeoTIFF",
-  "ResponsibleOrganisation": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
-  "LimitationsOnPublicAccess": "Any limitations of public access or use",
-  "UseConstraints": "Any constraints on the use of this data",
-  "Copyright": "Copyright information",
-  "SpatialReferenceSystem": "The spatial reference system of this data as a OGC urn identifier",
-  "Extent": {"Value": "urn:ogc:def:crs:EPSG::4326", "Vocab": "http://www.epsg-registry.org/"}, //Info about the spatial ref of the bounding box
-  "BoundingBox": {"North":"...", "South":"...", "East":"...", "West":"..."}, //Lat/Long bounds of the data
-  "MetadataDate": "20170131T101523", // Creation Timestamp for this metadata entry
-  "MetadataPointOfContact": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
-  "ResourceType": "dataset",
-  "RawMetadata": "Raw Metadata XML dump"
-}
-```
+
+  ```javascript
+  {
+    "ID": "bc24a058-3488-4929-b81a-517ab41bf529", // UUID should match the database ID given to the product,
+    "Title": "S1A_IW_GRDH_1SSV_20160817T105358_20160817T105423_012639_013D5D_68E8.SAFE", // Should match the folder in S3
+    "Abstract": "Simple Abstract, should be mostly generic across these products",
+    "TopicCategory": "A UK Gemini Topic Category"
+    "Keywords": [{"Value":"", "Vocab":""}, ...], // A list of keywords with an associated Vocabularly
+    "TemporalExtent": {"Begin": "20160817T105358", "End": "20160817T105423"}, // Timestamps for beginning and end of capture
+    "DatasetReferenceDate": "20170131T101523", // Timestamp for when this product was created
+    "Lineage": "Lineage Description, should be mostly generic across these products",
+    "SpatialResoultion": "10", // The spatial resolution of the data, should be the same across these products barring a new process
+    "ResourceLocator": "URL to the data on S3",
+    "AdditionalInformationSource": "URL to any additional metadata for this product",
+    "DataFormat": "GeoTIFF",
+    "ResponsibleOrganisation": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+    "LimitationsOnPublicAccess": "Any limitations of public access or use",
+    "UseConstraints": "Any constraints on the use of this data",
+    "Copyright": "Copyright information",
+    "SpatialReferenceSystem": "The spatial reference system of this data as a OGC urn identifier",
+    "Extent": {"Value": "urn:ogc:def:crs:EPSG::4326", "Vocab": "http://www.epsg-registry.org/"}, //Info about the spatial ref of the bounding box
+    "BoundingBox": {"North":"...", "South":"...", "East":"...", "West":"..."}, //Lat/Long bounds of the data
+    "MetadataDate": "20170131T101523", // Creation Timestamp for this metadata entry
+    "MetadataPointOfContact": {"Name":"...", "Role":"...", Email:"...", "Telephone":"...", "Website":"...", "Address":{"DeliveryPoint":"...", "City":"...", "PostalCode":"...", "Country":"..."}},
+    "ResourceType": "dataset",
+    "RawMetadata": "Raw Metadata XML dump"
+  }
+  ```
  7.  Push extracted data up to S3 bucket
  8.  Create entry in database catalog with this extracted information as shown in [schema](#databaseSchema)
  9.  Check for the existence of any OSNI formatted data (i.e. look for OSNI1952 folder)
