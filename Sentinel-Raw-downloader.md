@@ -51,4 +51,10 @@ Outputs
 
 s3://our-sentinel2-bucket/esa-download-workflow/[current date]/_success.json - Contains count of downloaded products
 
+# Original workflow
+
+The workflow for the original (non luigi) esa downloader
+![Original downloader workflow](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task%20(original).jpg)
+
+[Download (GraphML)](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task%20(original).graphml)
 
