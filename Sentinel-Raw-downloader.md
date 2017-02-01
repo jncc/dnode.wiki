@@ -1,6 +1,4 @@
-Each task is configured and instantiated in a docker container. Inputs and outputs are written to an s3 workflow bucket. The steps outlined run inside docker containers and are not visible to the workflow managment system. Only identified outputs and inputs are written to s3 all other data is written to temporary storage within the docker container.
-
-Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
+Acquiring Sentinel satellite data from European Space Agency web hub
 -------------------------------------------------------------------------------
 
 ![Work flow chart](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task.jpg)
@@ -9,11 +7,10 @@ Example 1. Acquiring Sentinel satellite data from European Space Agency web hub
 
 ### Workflow
 
-SentinelListTask
+CreateAvailableProductsList Task
 On success -->
-SentinelDownloadTask
-On success -->
-SentinelCatalogueTask
+DownloadAvailableProducts Task
+
 
 ### SentinelListTask
 Composes a json list of new products that should be downloaded by collecting data on newly available products and evaluation which previously identified products haven't already been downloaded.
