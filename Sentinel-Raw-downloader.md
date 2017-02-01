@@ -42,28 +42,13 @@ Depends on 1 file
 
 s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/avaialabelProducts.json - List of available products from last run
 
- - Reads in avaialable products file
- - Attempts to download each available product from the ESA hub or determine if it is available in other repositories
- - Moves successfully downloded products to the s3 sentinel repo
- - Writes the metadata and location for each successfully downloaded product to downloadedProducts.json
-
+ - Reads in available products file (available.json)
+ - Attempts to download each available product from the ESA hub
+ - Moves successfully downloaded products to the s3 sentinel repo
+ - Writes the metadata and location for each successfully downloaded product to the catalog
+ - Creates _success.json on completion
 Outputs
 
-s3://our-sentinel2-bucket/esa-download-workflow/[current date]/downloadedProducts.json - List of downloaded products
+s3://our-sentinel2-bucket/esa-download-workflow/[current date]/_success.json - Contains count of downloaded products
 
-May need to accomodate partially downloaded files between runs
- 
-### SentinelCatalogueTask
-
-Depends on EsaDownloadTask
-
-Writes the properties and other metadata to the catalogue (generates new catalogue records).
-Calls the catalogue API with the relevant info. 
-
-Depends on 1 file
-
-s3://our-sentinel2-bucket/esa-download-workflow/[last run date]/downloadedProducts.json - List of downloaded products
-
-- Reads in downloadedProducts
-- Calls the catalogue service api generating a new record from the json data in downloaded products.
 
