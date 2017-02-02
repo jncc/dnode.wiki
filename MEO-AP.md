@@ -10,8 +10,13 @@ Data available by FTP from [ftp://ftp.rsg.pml.ac.uk/occci-v3.0/geographic/](ftp:
 ##Workflow##
 A luigi workflow to do the following:
 
+* Determine new data to be downloaded from FTP site
+* Create a list of files for processing
+
+A luigi workflow to do the following for each file:
+
 * Download NetCDF file from ftp site
-* Add metadata to catalog (?)
+* Add metadata to catalog
 * Convert NetCDF to GeoTIFF in Python or GDAL (?)
 * Crop GeoTIFF to UK bounding box
 * Upload to S3
