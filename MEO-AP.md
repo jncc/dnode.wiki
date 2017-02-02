@@ -12,7 +12,7 @@ A luigi workflow to do the following:
 
 * Download NetCDF file from ftp site
 * Add metadata to catalog (?)
-* Convert NetCDF to GeoTIFF in Pyton or GDAL (?)
+* Convert NetCDF to GeoTIFF in Python or GDAL (?)
 * Crop GeoTIFF to UK bounding box
 * Upload to S3
 
