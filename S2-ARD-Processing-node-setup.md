@@ -42,3 +42,9 @@ source activate osgeoenv
 export CPL_ZIP_ENCODING=UTF-8
 
 sh Pre_Processing.sh
+
+# Demo workflow
+
+![Demo workflow](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20ARD%20demo%20process.jpg)
+
+[Download (graphml)](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20ARD%20demo%20process.graphml)
