@@ -17,6 +17,6 @@ A luigi workflow to do the following for each file:
 
 * Download NetCDF file from ftp site
 * Convert and crop NetCDF to GeoTIFF in GDAL
-** Command is gdal_translate NETCDF:<in file>:chlor_a -projwin -24 63 6 48 <out file>
+* - Command is gdal_translate NETCDF:<in file>:chlor_a -projwin -24 63 6 48 <out file>
 * Upload to S3
 * Add metadata to database
