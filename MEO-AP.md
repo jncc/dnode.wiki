@@ -16,7 +16,7 @@ A luigi workflow to do the following:
 A luigi workflow to do the following for each file:
 
 * Download NetCDF file from ftp site
-* Convert NetCDF to GeoTIFF in Python or GDAL (?)
-* Crop GeoTIFF to UK bounding box
+* Convert and crop NetCDF to GeoTIFF in GDAL
+** Command is gdal_translate NETCDF:<in file>:chlor_a -projwin -24 63 6 48 <out file>
 * Upload to S3
 * Add metadata to database
