@@ -6,6 +6,9 @@ The data source is [https://www.oceancolour.org/](https://www.oceancolour.org/) 
 
 Data available by FTP from [ftp://ftp.rsg.pml.ac.uk/occci-v3.0/geographic/](ftp://ftp.rsg.pml.ac.uk/occci-v3.0/geographic/)  
 
+### Secondary source of data ###
+Sea Surface Temperature [ http://mur.jpl.nasa.gov/DownloadDataText.php]( http://mur.jpl.nasa.gov/DownloadDataText.php)
+
 
 ##Workflow##
 A luigi workflow to do the following:
