@@ -6,7 +6,7 @@
 * scotlidar - create complete DTM, DSM products MD 1 day
 * eo - dataset info LH 
 
-complete by 17th Mar latest
+complete by 17th Mar LATEST
 
 * scotlidar - update UI to support collection wms PM/MD
 * scotlidar - fork and setting up new instance PM/MD
