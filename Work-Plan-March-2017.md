@@ -38,3 +38,4 @@ April onwards
 * eocoe - add data to front end NDWI
 * eo - cloud filtering
 * eo - improving pipeline
+* eo- complete S2 ard pipeline
