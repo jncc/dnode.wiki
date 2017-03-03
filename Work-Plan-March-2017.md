@@ -4,7 +4,8 @@
 * eocoe - fix up UI: make filtering work, wire up map PM/FM
 * eocoe - integrate app db PM/FM
 * scotlidar - create complete DTM, DSM products MD 1 day 
-17th Mar latest
+
+complete by 17th Mar latest
 
 * scotlidar - setting up new instance
 * scotlidar - front end skin
