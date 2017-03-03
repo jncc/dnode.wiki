@@ -3,7 +3,8 @@
 * scotlidar - create json blob for scottish lidar data (include collections, representation for wms) MD: 1 day
 * eocoe - fix up UI: make filtering work, wire up map PM/FM
 * eocoe - integrate app db PM/FM
-* scotlidar - create complete DTM, DSM products MD 1 day 
+* scotlidar - create complete DTM, DSM products MD 1 day
+* eo - dataset info LH 
 
 complete by 17th Mar latest
 
@@ -19,11 +20,11 @@ complete by 17th Mar latest
 
 complete by 31st March
 
-bonuses below
-* meo-ap - connect deli to catalog db 
+bonuses below 2 weeks
+* meo-ap - connect deli to catalog db
 * meo-ap - migrate json blob
 * meo-ap - UI modification - way of showing 1 product at a time on map
-* meo-ap - investigation Geoserver with 6500 layers (time series possible solution?)
+* meo-ap - investigation Geoserver with 6500 layers (time series possible solution?) PG possibly
 * meo-ap - write metadata and add to static landing page
 
 
