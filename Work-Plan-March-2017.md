@@ -13,7 +13,6 @@ complete by 17th Mar latest
 * scotlidar - front end skin MD
 * scotlidar - html static landing page with 2 links to SSDI (dataset level) PM
 * eo - find out how to make multipage apps MD
-
 * eopoc - visit Sopra steria
 * meo-ap - catalog db with meo ap data PG/MD (include FM initial chat)
 * meo-ap - static page back up position PG 0.5 day
