@@ -28,9 +28,10 @@ bonuses below 2 weeks
 
 
 April onwards
+* scotlidar - Lidar 2 data prep
+* meo-ap - elements not got to
 * eocoe - tileserver
 * eocoe - make available S2 ARD chunked data (10km, 100km download)
 * eocoe - add data to front end S1 ARD
 * eocoe - add data to front end NDVI
 * eocoe - add data to front end NDWI
-* scotlidar - Lidar 2 data prep
