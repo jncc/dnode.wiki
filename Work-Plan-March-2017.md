@@ -1,17 +1,21 @@
-scottish lidar
-* scotlidar - update UI model to support collections
-* scotlidar - update UI to support collection wms
-* scotlidar - create json blob for scottish lidar data (include collections, representation for wms)
+
+* eo - update UI model to support collections PM/FM: 1 day
+* scotlidar - create json blob for scottish lidar data (include collections, representation for wms) MD: 1 day
+* eocoe - fix up UI: make filtering work, wire up map PM/FM
+* eocoe - integrate app db PM/FM
+* scotlidar - create complete DTM, DSM products MD 1 day 
+17th Mar latest
+
 * scotlidar - setting up new instance
 * scotlidar - front end skin
 * scotlidar - html static landing page with 2 links to SSDI (dataset level)
+* scotlidar - update UI to support collection wms
 
-eopoc
 * eopoc - visit Sopra steria
-* eocoe - fix up UI: make filtering work, wire up map
-* eocoe - integrate app db 
 
-meo-ap
+
+
+
 * meo-ap - catalog db with meo ap data
 * meo-ap - connect deli to catalog db 
 * meo-ap - migrate json blob
@@ -21,5 +25,6 @@ meo-ap
 * meo-ap - static page back up position
 
 later
-* eopoc - make available s2 ard chunked data
-* eopoc - add data to front end 
+* scotlidar - Lidar 2 data prep
+* eocoe - make available s2 ard chunked data
+* eocoe - add data to front end 
