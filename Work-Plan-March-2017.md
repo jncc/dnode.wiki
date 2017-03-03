@@ -35,3 +35,5 @@ April onwards
 * eocoe - add data to front end S1 ARD
 * eocoe - add data to front end NDVI
 * eocoe - add data to front end NDWI
+* eo - cloud filtering
+* eo - improving pipeline
