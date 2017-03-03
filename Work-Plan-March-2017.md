@@ -11,11 +11,15 @@ complete by 17th Mar latest
 * scotlidar - fork and setting up new instance PM/MD
 * scotlidar - front end skin MD
 * scotlidar - html static landing page with 2 links to SSDI (dataset level) PM
+* eo - find out how to make multipage apps MD
 
 * eopoc - visit Sopra steria
-* meo-ap - catalog db with meo ap data
+* meo-ap - catalog db with meo ap data PG/MD (include FM initial chat)
 * meo-ap - static page back up position PG 0.5 day
 
+complete by 31st March
+
+bonuses below
 * meo-ap - connect deli to catalog db 
 * meo-ap - migrate json blob
 * meo-ap - UI modification - way of showing 1 product at a time on map
@@ -23,7 +27,10 @@ complete by 17th Mar latest
 * meo-ap - write metadata and add to static landing page
 
 
-later
+April onwards
+* eocoe - tileserver
+* eocoe - make available S2 ARD chunked data (10km, 100km download)
+* eocoe - add data to front end S1 ARD
+* eocoe - add data to front end NDVI
+* eocoe - add data to front end NDWI
 * scotlidar - Lidar 2 data prep
-* eocoe - make available s2 ard chunked data
-* eocoe - add data to front end 
