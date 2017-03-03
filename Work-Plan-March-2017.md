@@ -5,6 +5,7 @@
 * eocoe - integrate app db PM/FM
 * scotlidar - create complete DTM, DSM products MD 1 day
 * eo - dataset info LH 
+* eo - consider where this will all live
 
 complete by 17th Mar LATEST
 
