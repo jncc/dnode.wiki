@@ -34,8 +34,8 @@ Other Principals
 
 Data Formats
 ============
-*Spatial Data * WGS84
-*File sizes * Bytes
+* Spatial Data = WGS84
+* File sizes = Bytes
 
 Tech
 ====
