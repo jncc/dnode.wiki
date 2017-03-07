@@ -13,9 +13,9 @@ Collection
 * Mastermap
 * Land Cover map
 * Any collection of products (A collection may have just one product)
-** property mappings can go into importer config
-** metadata will be common bits for all products in a collection 
-** metadata will be expressed in the topcat gemini2 format
+ * property mappings can go into importer config
+ * metadata will be common bits for all products in a collection 
+ * metadata will be expressed in the topcat gemini2 format
 
 Catalog should
 ==============
