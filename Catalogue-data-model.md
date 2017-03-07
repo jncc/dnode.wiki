@@ -5,7 +5,7 @@ The catalogue describes data **products** and **collections** of data products.
 - `collection_id` (UUID) The id of the product's associated collection. 
 - `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the product.
 - `properties` (JSONB) The product-specific properties. For example, for a Sentinel-2 product the properties would be the data returned by the ESA portal at the time the product is downloaded.
-- `representations` (JSONB) The collection of locations of different representations of the data, e.g. S3 path, WMS url.
+- `data` (JSONB) The collection of locations of different representations of the data, e.g. S3 path, WMS url.
 - `footprint` (Geometry) The most detailed geometry available that is covered by the product, for searching.
 
 ## collection
