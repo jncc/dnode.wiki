@@ -27,6 +27,17 @@ Catalog should
 - Record the details of the process by which a product was derived
 - Provide exportable metadata about the product and collection in a known format (gemini). This should allign with topcat
 
+Other Principals
+================
+-Any record is created at the point a product / collection is added / created in the system. That data should not change from that point except to accomodate changes in catalog structure or correct errors.
+-A recreated product is a new product and should be treated accordingly
+-A deleted / overwritten product should be deleted.
+
+Data Formats
+============
+-Spatial Data - WGS84
+-File sizes - Bytes
+
 Tech
 ====
 Postgres has the ability to store json in a binary format (jsonb). Jsonb fields can be indexed and queried along with conventional scaler and relational data. 
