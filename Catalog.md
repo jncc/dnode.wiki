@@ -20,12 +20,11 @@ Collection
 
 Catalog should
 ==============
-- Contain the temporal and spatial extents associated with a product allowing them to be queried efficiently
-- Contain the properties that are unique to that (type of) product - these probably constitute the dimensions against which products would be filtered
+- Contain the spatial extents associated with a product allowing them to be queried efficiently
+- Contain the properties that are unique to that (type of) product - these would constitute the dimensions against which products would be filtered, such as the temporal extents.
 - Show how the lienage of a product relates to other products in the catalogue
-- Allow the lineage to be queried in a maliable fassion - ie products derived from a product, ancestors of a product. Also complex queries like collections containing products derived from the products of other collections (collection lineage)
-- Document the versions of collections
-- Record the details of how a process was derived
+- Allow the lineage to be queried in a flexable fashion - ie products derived from a product, ancestors of a product. Also complex queries like collections containing products derived from the products of other collections (collection lineage)
+- Record the details of the process by which a product was derived
 - Provide exportable metadata about the product and collection in a known format (gemini). This should allign with topcat
 
 Tech
