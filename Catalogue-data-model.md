@@ -13,6 +13,7 @@ The catalogue describes data **products** and **collections** of data products.
 - `name` (String) The name of the collection. For example, 'Sentinel-2 Raw', 'GB National Forest Inventory'
 - `footprint` (Geometry) The area covered by the collection. For example, for some collections it may be appropriate to specify a UK bounding box. This doesn't imply that there is necessarily data for the entire UK.
 - `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the collection.
+- `data` (JSONB) The collection of locations of different representations of the data at the collection level, e.g. a WMS layer covering all products in the collection.
 
 ## product_lineage
 
