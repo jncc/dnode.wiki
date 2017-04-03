@@ -15,7 +15,7 @@ It enables tasks to be re run and provides visibility of queue length and queue 
 Enables the containerisation of a processing environment. S2 ARD processing is a set of tools and libraries tied together with script and code. Docker enables the complete environment to be managed as a unit.
 Enables the development of processing chains to be externalised with little input, except that the process is triggered in a specified manner and terminates in a specified way.
 
-# Workflow EC2 instance
+# Workflow manager - EC2 instance
 Purpose:
 * Runs Luigi central scheduler
 * Runs RabbitMQ server (message broker
@@ -30,13 +30,13 @@ Purpose:
 * Reads job spec from the message queue
 * Initiates docker workflow and passes job spec to it.
 
-# Docker workflow - generic
+# Docker workflow - generic luigi workflow
 Purpose:
 * Starts a specified docker instance in EC2
 * Passes the job spec (json) to a /job endpoint on the instance
 * Preferably remains connected to the instance until it has succeeded / failed at it's task
 
-# S2 ARD Docker instances
+# S2 ARD Docker instance
 Purpose:
 * Reads in specified raw S2 data file(s)
 * Generates S2 ARD product
