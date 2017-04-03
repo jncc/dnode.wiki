@@ -6,18 +6,18 @@ Make these failures visible
 Make the work to recover from these failures minimal  
 
 ## Luigi 
-Luigi provides a mechanism for executing and monitoring a sequence of tasks that make up a workflow
-It can accommodate long running tasks
+Luigi provides a mechanism for executing and monitoring a sequence of tasks that make up a workflow  
+It can accommodate long running tasks  
 Tasks cannot run in parallel, however multiple workers can run multiple workflows 
 
 ## Rabbit MQ
-Rabbit MQ is a message broker that enables a sequence of tasks to be handled in parallel by triggering a separate process for each.
-It handles task failure by preserving messages that fail to be processed correctly.
-It enables tasks to be re run and provides visibility of queue length and queue failures.
+Rabbit MQ is a message broker that enables a sequence of tasks to be handled in parallel by triggering a separate process for each.  
+It handles task failure by preserving messages that fail to be processed correctly.  
+It enables tasks to be re run and provides visibility of queue length and queue failures.  
 
 ## Docker
-Enables the containerisation of a processing environment. S2 ARD processing is a set of tools and libraries tied together with script and code. Docker enables the complete environment to be managed as a unit.
-Enables the development of processing chains to be externalised with little input, except that the process is triggered in a specified manner and terminates in a specified way.
+Enables the containerisation of a processing environment. S2 ARD processing is a set of tools and libraries tied together with script and code. Docker enables the complete environment to be managed as a unit.  
+Enables the development of processing chains to be externalised with little input, except that the process is triggered in a specified manner and terminates in a specified way.  
 
 # Workflow manager - EC2 instance
 Purpose:
