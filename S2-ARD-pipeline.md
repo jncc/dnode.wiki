@@ -23,6 +23,7 @@ Enables the development of processing chains to be externalised with little inpu
 Purpose:
 * Runs Luigi central scheduler
 * Runs RabbitMQ server (message broker
+## Tasks:
 
 # Publisher - luigi workflow
 Purpose:
