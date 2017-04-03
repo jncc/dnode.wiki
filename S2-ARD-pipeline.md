@@ -43,15 +43,24 @@ Purpose:
 * Initiates docker workflow and passes job spec to it.
 ## Tasks
 * Pick up messages from the rabbitMq queue and sequentially instantiates the Docker workflow using the shell commandline and with the following parameters.  
-- Docker image name
-- job spec location
-- Determine a way to control the number of instances or messages that are processed in parrallel
+** Docker image name  
+** job spec location  
+* Determine a way to control the number of instances or messages that are processed in parallel
 
 # Docker workflow - generic luigi workflow
 Purpose:
 * Starts a specified docker instance in EC2
 * Passes the job spec (json) to a /job endpoint on the instance
 * Preferably remains connected to the instance until it has succeeded / failed at it's task
+## Tasks
+* Create task to read in job spec
+* Pull latest docker image from ECR repo (if not done automatically)
+* Determine how to spaw a docker instance using boto. Docker for AWS api appears to be only usable with docker enterprise. Therefore the aws boto libraries will probably have to be used.
+* Pass job spec to instance
+* Workflow should if possible remain "connnected" to the running docker instance.
+* Determine a way for the docker instance to report success / failure.
+* Report back to the message queue that the message has been handled successfully / has failed.
+## Notes
 
 
 # S2 ARD Docker instance
@@ -60,7 +69,9 @@ Purpose:
 * Generates S2 ARD product
 * Writes product to s3
 * Writes metadata to catalog
-* Terminates on completion.
+## Tasks
+* Processing is triggered by a node web sever. Determine best way to trigger a long running shell task. (spawn)
+* Instance should terminate on completion.
 
 What we have
 * Existing luigi workflow that launches a docker instance
