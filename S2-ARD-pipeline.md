@@ -1,6 +1,10 @@
 ![workflow](https://raw.githubusercontent.com/jncc/dnode/master/docs/Sentinal%20ARD%20High%20level%20workflow.jpg)
 
 # Overview
+Intermittent failures in long running distributed processes should be expected and the architecture must:  
+Make these failures visible  
+Make the work to recover from these failures minimal  
+
 ## Luigi 
 Luigi provides a mechanism for executing and monitoring a sequence of tasks that make up a workflow
 It can accommodate long running tasks
