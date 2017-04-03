@@ -1,3 +1,5 @@
+[Workflow](https://raw.githubusercontent.com/jncc/dnode/master/docs/Sentinal%20ARD%20High%20level%20workflow.jpg)
+
 4 weeks, 1 person
 * make docker for AWS work
 * finish off docker processor web service
