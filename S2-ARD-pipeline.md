@@ -8,6 +8,7 @@ Make the work to recover from these failures minimal
 ## Luigi 
 Luigi provides a mechanism for executing and monitoring a sequence of tasks that make up a workflow  
 It can accommodate long running tasks  
+State is maintained in S3   
 Tasks cannot run in parallel, however multiple workers can run multiple workflows 
 
 ## Rabbit MQ
@@ -24,22 +25,34 @@ Purpose:
 * Runs Luigi central scheduler
 * Runs RabbitMQ server (message broker
 ## Tasks:
+* Create ansible script to generate sever - Low priority
 
 # Publisher - luigi workflow
 Purpose:
 * Identifies S2 ard products that need creating
 * Creates job specification and adds to message queue
+## Tasks
+* Create task to read in a json file of source  products. - Automatic identification is not possible because no cloud cover algorithm exists.
+* Create task to write each job spec out to an S3 location
+* Create task to publish messages to a rabbitMq Queue specifying job spec location.
+* Create cron job to execute this 
 
 # Listener
 Purpose:
 * Reads job spec from the message queue
 * Initiates docker workflow and passes job spec to it.
+## Tasks
+* Pick up messages from the rabbitMq queue and sequentially instantiates the Docker workflow using the shell commandline and with the following parameters.  
+- Docker image name
+- job spec location
+- Determine a way to control the number of instances or messages that are processed in parrallel
 
 # Docker workflow - generic luigi workflow
 Purpose:
 * Starts a specified docker instance in EC2
 * Passes the job spec (json) to a /job endpoint on the instance
 * Preferably remains connected to the instance until it has succeeded / failed at it's task
+
 
 # S2 ARD Docker instance
 Purpose:
