@@ -11,10 +11,10 @@ It can accommodate long running tasks
 State is maintained in S3   
 Tasks cannot run in parallel, however multiple workers can run multiple workflows 
 
-## Rabbit MQ
-Rabbit MQ is a message broker that enables a sequence of tasks to be handled in parallel by triggering a separate process for each.  
-It handles task failure by preserving messages that fail to be processed correctly.  
-It enables tasks to be re run and provides visibility of queue length and queue failures.  
+## Work Queue
+The work queue needs development. It could be Rabbit MQ which is a message broker that enables a sequence of tasks to be handled in parallel by triggering a separate process for each, and this has been investigated or more likely the Luigi central scheduler can spool up a worker for a set of tasks.
+It should handle task failure enabling the failed task to be rerun.  
+It should provide visibility of queue length and queue failures.  
 
 ## Docker
 Enables the containerisation of a processing environment. S2 ARD processing is a set of tools and libraries tied together with script and code. Docker enables the complete environment to be managed as a unit.  
@@ -23,7 +23,7 @@ Enables the development of processing chains to be externalised with little inpu
 # Workflow manager - EC2 instance
 Purpose:
 * Runs Luigi central scheduler
-* Runs RabbitMQ server (message broker
+* May run other tasks such as a message broker if one is used for work queue management.
 ## Tasks:
 * Create ansible script to generate sever - Low priority
 
@@ -34,18 +34,8 @@ Purpose:
 ## Tasks
 * Create task to read in a json file of source  products. - Automatic identification is not possible because no cloud cover algorithm exists.
 * Create task to write each job spec out to an S3 location
-* Create task to publish messages to a rabbitMq Queue specifying job spec location.
+* Create task to publish messages to a work queue specifying job spec location.
 * Create cron job to execute this 
-
-# Listener
-Purpose:
-* Reads job spec from the message queue
-* Initiates docker workflow and passes job spec to it.
-## Tasks
-* Pick up messages from the rabbitMq queue and sequentially instantiates the Docker workflow using the shell commandline and with the following parameters.  
-** Docker image name  
-** job spec location  
-* Determine a way to control the number of instances or messages that are processed in parallel
 
 # Docker workflow - generic luigi workflow
 Purpose:
