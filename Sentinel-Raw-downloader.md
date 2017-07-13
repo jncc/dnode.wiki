@@ -5,6 +5,8 @@ Acquiring Sentinel satellite data from European Space Agency web hub
 
 [Download (GraphML)](https://github.com/jncc/dnode/blob/master/docs/Sentinel%20Download%20Task.graphml)
 
+This runs in a parameterised docker instance.
+
 ### Workflow
 
 CreateAvailableProductsList Task
